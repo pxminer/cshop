@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CONNECT SHOP — техніка, Trade-in і сервіс у Вижниці</title>
+<title>CONNECT SHOP — техніка, Trade-in iPhone і сервіс у Вижниці</title>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0B0B0D;--s:#141418;--o:#FF6B00;--w:#fff;--m:#a3a3ad;--l:#26262d}
@@ -27,7 +27,7 @@ section{padding:80px 0}
 header{position:sticky;top:0;z-index:5;background:#0b0b0de8;backdrop-filter:blur(12px);border-bottom:1px solid var(--l)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
 .logo{display:flex;align-items:center;gap:8px;font:700 15px Unbounded,sans-serif;white-space:nowrap}
-nav{display:flex;gap:22px;font-size:14px;font-weight:600;color:var(--m)}
+nav{display:flex;gap:clamp(14px,1.6vw,22px);font-size:14px;font-weight:600;color:var(--m)}
 nav a:hover{color:var(--o)}
 .bar .btn{padding:9px 14px}
 #burger{display:none}
@@ -84,19 +84,25 @@ dialog::backdrop{background:#000b}
 dialog form{display:grid;gap:12px;padding:16px 20px 20px}
 #toast{position:fixed;left:16px;right:16px;bottom:16px;margin:auto;max-width:460px;background:var(--w);color:#111;padding:14px 18px;border-radius:12px;font-weight:600;z-index:9}
 [hidden]{display:none!important}
-@media(max-width:920px){
+@media(max-width:1080px){
 #burger{display:block}
 nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--s);flex-direction:column;padding:20px}
 nav.open{display:flex}
+}
+@media(max-width:920px){
 .hero,.two{grid-template-columns:1fr}
 .perks{grid-template-columns:1fr 1fr}
 }
 @media(max-width:520px){.perks,.ba{grid-template-columns:1fr}.bar .tg span{display:none}section{padding:56px 0}}
 .bar .btn{min-height:44px}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.hero .shot{animation:fl 6s ease-in-out infinite}
+#snote{color:var(--m);margin:0 0 20px}
+@media(hover:hover){#sitems .prod:hover{transform:perspective(900px) rotateX(3deg) translateY(-4px)}}
 .two>*,.hero>*{min-width:0}
 @media(max-width:520px){dialog{margin:12px auto auto}}
 @media(max-width:430px){.logo{font-size:12px;gap:6px}.logo svg{width:28px;height:31px}.bar{gap:8px}.bar .btn{padding:9px 11px;font-size:14px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -118,7 +124,7 @@ nav.open{display:flex}
 
 <header><div class="wrap bar">
 <a class="logo" href="#top"><svg width="34" height="38"><use href="#logo"/></svg>CONNECT SHOP</a>
-<nav id="nav"><a href="#tradein">Trade-in</a><a href="#parts">Оплата частинами</a><a href="#catalog">Каталог</a><a href="#service">Сервіс та гарантія</a><a href="#contacts">Контакти</a></nav>
+<nav id="nav"><a href="#tradein">Trade-in iPhone</a><a href="#parts">Оплата частинами</a><a href="#catalog">Каталог</a><a href="#service">Сервіс та гарантія</a><a href="#contacts">Контакти</a></nav>
 <div class="acts" style="flex-wrap:nowrap;gap:8px"><a class="btn or tg" href="https://t.me/connect_shop2023" target="_blank" rel="noopener">Telegram <span>@connect_shop2023</span></a><button class="btn" id="burger" aria-label="Меню" aria-expanded="false">☰</button></div>
 </div></header>
 
@@ -127,14 +133,14 @@ nav.open{display:flex}
 <div class="hero">
 <div>
 <div class="swap">iPhone <svg class="ic"><use href="#swap"/></svg> iPhone</div>
-<h1>Обміняй свій телефон у будь-який зручний час</h1>
-<p>Віддаєте старий, доплачуєте різницю й забираєте новий. А ще техніку можна купити в оплату частинами під 0%.</p>
-<div class="acts"><a class="btn or" href="#estimate">Розрахувати Trade-in</a><a class="btn" href="#catalog">Переглянути каталог</a></div>
+<h1>Обміняй свій iPhone у будь-який зручний час</h1>
+<p>Trade-in діє лише на iPhone: віддаєте старий iPhone, доплачуєте різницю й забираєте новий. А ще техніку можна купити в оплату частинами під 0%.</p>
+<div class="acts"><a class="btn or" href="#estimate">Розрахувати Trade-in iPhone</a><a class="btn" href="#catalog">Переглянути каталог</a></div>
 </div>
 <img class="shot" id="heroImg" alt="Два iPhone для обміну в CONNECT SHOP">
 </div>
 <div class="perks">
-<div><svg class="ic"><use href="#swap"/></svg>Trade-in за 15 хвилин</div>
+<div><svg class="ic"><use href="#swap"/></svg>Trade-in iPhone за 15 хвилин</div>
 <div><svg class="ic"><use href="#cardi"/></svg>Частинами 0%: Monobank, ПриватБанк, ПУМБ</div>
 <div><svg class="ic"><use href="#shield"/></svg>Офіційна гарантія</div>
 <div><svg class="ic"><use href="#pin"/></svg>Магазин у м. Вижниця</div>
@@ -142,14 +148,14 @@ nav.open{display:flex}
 </div>
 
 <section id="tradein"><div class="wrap">
-<h2>Trade-in: швидко, вигідно, зручно</h2>
-<p class="lead">Обміняйте старий телефон на будь-який телефон у магазині з доплатою.</p>
+<h2>Trade-in iPhone: швидко, вигідно, зручно</h2>
+<p class="lead">Trade-in діє лише на iPhone: обміняйте свій старий iPhone на iPhone із наявності магазину з доплатою.</p>
 <div class="grid">
-<div class="card"><div class="num">1</div><h3>Приносите телефон</h3><p>Приходьте в магазин у Вижниці у зручний час.</p></div>
+<div class="card"><div class="num">1</div><h3>Приносите свій iPhone</h3><p>Приходьте в магазин у Вижниці у зручний час.</p></div>
 <div class="card"><div class="num">2</div><h3>Перевіряємо стан</h3><p>Діагностуємо пристрій при вас.</p></div>
 <div class="card"><div class="num">3</div><h3>Називаємо вартість і міняємо</h3><p>Озвучуємо реальну оцінку, ви доплачуєте різницю.</p></div>
 </div>
-<div class="note"><svg class="ic"><use href="#pin"/></svg>Оцінка телефону проводиться лише на місці в магазині.</div>
+<div class="note"><svg class="ic"><use href="#pin"/></svg>Trade-in діє лише на iPhone. Оцінка проводиться лише на місці в магазині.</div>
 <div class="two">
 <div class="card"><h3>Що ми перевіряємо</h3><ul>
 <li><svg class="ic"><use href="#check"/></svg>Загальний зовнішній стан телефону</li>
@@ -158,7 +164,7 @@ nav.open{display:flex}
 <li><svg class="ic"><use href="#check"/></svg>Справність телефону</li>
 <li><svg class="ic"><use href="#check"/></svg>Чи оригінальні деталі</li></ul></div>
 <div class="white">
-<h3>Реальний приклад обміну</h3>
+<h3>Реальний приклад обміну iPhone</h3>
 <div class="ba">
 <div>До<b>iPhone 12 Pro Max</b>256 ГБ, батарея 78%</div>
 <div>Після<b>iPhone 16 Pro</b>256 ГБ, батарея 100%</div>
@@ -168,10 +174,10 @@ nav.open{display:flex}
 </div>
 </div>
 <form class="card" id="estimate" style="margin-top:16px">
-<h3>Запис на оцінку в магазині</h3>
-<p>Опишіть телефон, і ми підготуємося до вашого візиту. Точну суму назвемо після огляду.</p>
+<h3>Запис на оцінку iPhone в магазині (Trade-in)</h3>
+<p>Опишіть свій iPhone, і ми підготуємося до вашого візиту. Точну суму назвемо після огляду.</p>
 <div class="form">
-<label>Ваш телефон<select name="Мій телефон" id="old"></select></label>
+<label>Ваш iPhone<select name="Мій iPhone" id="old"></select></label>
 <label>Пам’ять<select name="Пам’ять"><option>64 ГБ</option><option selected>128 ГБ</option><option>256 ГБ</option><option>512 ГБ</option><option>1 ТБ</option></select></label>
 <label>Стан батареї, %<input name="Батарея, %" type="number" min="1" max="100" placeholder="85"></label>
 <label>Зовнішній стан<select name="Стан"><option>Як новий</option><option>Є дрібні подряпини</option><option>Є сколи або тріщини</option></select></label>
@@ -199,6 +205,15 @@ nav.open{display:flex}
 <li><svg class="ic"><use href="#check"/></svg>Підтвердьте покупку в застосунку та забирайте.</li></ul></div>
 <div><h3>На що діє</h3><p style="margin-top:10px">iPhone, MacBook, iPad, смарт-годинники та дорожчі аксесуари. Кількість платежів і доступність для конкретної моделі уточнюйте перед покупкою: вони залежать від банку та вашого ліміту.</p></div>
 </div>
+</div></section>
+
+<section id="stock"><div class="wrap">
+<h2>Наявність iPhone та iPad</h2>
+<p class="lead">Приклади позицій. Точну наявність і ціну підтвердимо в Telegram.</p>
+<div class="tabs" id="stabs" role="group" aria-label="Категорія"></div>
+<div class="tabs" id="sfilter" role="group" aria-label="Статус наявності"></div>
+<p id="snote"></p>
+<div class="grid" id="sitems"></div>
 </div></section>
 
 <section id="catalog"><div class="wrap">
@@ -234,7 +249,7 @@ nav.open{display:flex}
 <iframe loading="lazy" title="Вижниця на карті" src="https://www.google.com/maps?q=%D0%92%D0%B8%D0%B6%D0%BD%D0%B8%D1%86%D1%8F&hl=uk&output=embed"></iframe>
 </div></section>
 </main>
-<footer><div class="wrap">© 2026 CONNECT SHOP, м. Вижниця. Техніка, Trade-in та сервіс.</div></footer>
+<footer><div class="wrap">© 2026 CONNECT SHOP, м. Вижниця. Техніка, Trade-in iPhone та сервіс.</div></footer>
 
 <dialog id="modal" aria-labelledby="mtitle">
 <div class="mhead"><div><h3 id="mtitle">Швидка заявка</h3><b id="item" style="color:var(--o)"></b></div><button class="x" type="button" id="xbtn" aria-label="Закрити">✕</button></div>
@@ -266,9 +281,22 @@ items.innerHTML=goods.filter(g=>g[0]==cat).map(([c,n,p,s])=>`<article class="car
 render();
 months.onchange=render;
 const phones=["11","12","12 Pro","12 Pro Max","13","13 Pro","13 Pro Max","14","14 Pro","14 Pro Max","15","15 Pro","15 Pro Max","16","16 Pro","16 Pro Max","17","17 Pro","17 Pro Max"];
-old.innerHTML=phones.map(p=>`<option>iPhone ${p}</option>`).join("")+"<option>Інший телефон</option>";
+old.innerHTML=phones.map(p=>`<option>iPhone ${p}</option>`).join("");
 want.innerHTML="<option>Ще обираю</option>"+goods.filter(g=>g[0]=="iphone").map(g=>`<option>${g[1]}</option>`).join("");
 
+const stock={
+iphone:[["iPhone 17 Pro Max","512 ГБ","Новий",0],["iPhone 17 Pro","256 ГБ","Новий",0],["iPhone 17","256 ГБ","Новий",1],["iPhone 16 Pro","256 ГБ","Новий",1],["iPhone 16","128 ГБ","Новий",1],["iPhone 15","128 ГБ","Новий",1]],
+ipad:[["iPad 11″ (A16)","128 ГБ","Wi-Fi",1],["iPad 11″ (A16)","256 ГБ","Wi-Fi + Cellular",1],["iPad mini (A17 Pro)","128 ГБ","Wi-Fi + Cellular",1],["iPad Air 11″ M3","128 ГБ","Wi-Fi",0],["iPad Air 13″ M3","256 ГБ","Wi-Fi",0],["iPad Pro 11″ M5","256 ГБ","Wi-Fi",0]]};
+const sNote={iphone:"Trade-in діє лише на iPhone: можна обміняти старий iPhone на модель із наявності.",ipad:"Trade-in на iPad не діє. iPad можна придбати повністю або частинами."};
+let sc="iphone",sf="all";
+function renderStock(){
+const tab=(a,k,v,cur)=>`<button class="btn ${k==cur?"on":""}" data-${a}="${k}" aria-pressed="${k==cur}">${v}</button>`;
+stabs.innerHTML=[["iphone","iPhone"],["ipad","iPad"]].map(([k,v])=>tab("sc",k,v,sc)).join("");
+sfilter.innerHTML=[["all","Усі"],["1","В наявності"],["0","Під замовлення"]].map(([k,v])=>tab("sf",k,v,sf)).join("");
+snote.textContent=sNote[sc];
+sitems.innerHTML=stock[sc].filter(g=>sf=="all"||g[3]==sf).map(([n,m,f,s])=>`<article class="card prod"><div class="pic"><svg class="ic"><use href="#${sc}"/></svg></div><span class="st ${s?"":"wait"}">● ${s?"В наявності":"Під замовлення"}</span><h3>${n}</h3><small>${m} · ${f}</small><button class="btn ${s?"or":""}" data-item="${n}, ${m}, ${f}">Уточнити / Заявка</button></article>`).join("");
+}
+renderStock();
 let timer;
 function send(title,form){
 const text=[title,...[...new FormData(form)].filter(x=>x[1]).map(x=>x[0]+": "+x[1])].join("\n");
@@ -277,11 +305,13 @@ window.open("https://t.me/connect_shop2023?text="+encodeURIComponent(text),"_bla
 toast.textContent="Натисніть «Надіслати» в Telegram. Якщо поле порожнє, вставте скопійований текст.";
 toast.hidden=false;clearTimeout(timer);timer=setTimeout(()=>toast.hidden=true,7000);
 }
-estimate.onsubmit=e=>{e.preventDefault();send("Вітаю! Хочу записатися на оцінку Trade-in.",estimate)};
+estimate.onsubmit=e=>{e.preventDefault();send("Вітаю! Хочу записатися на оцінку iPhone для Trade-in.",estimate)};
 order.onsubmit=e=>{e.preventDefault();send("Вітаю! Заявка: "+item.textContent,order);modal.close()};
 document.addEventListener("click",e=>{
-const t=e.target.closest("[data-cat],[data-item]");
+const t=e.target.closest("[data-cat],[data-item],[data-sc],[data-sf]");
 if(t?.dataset.cat){cat=t.dataset.cat;render()}
+if(t?.dataset.sc){sc=t.dataset.sc;renderStock()}
+if(t?.dataset.sf){sf=t.dataset.sf;renderStock()}
 if(t?.dataset.item){item.textContent=t.dataset.item;modal.showModal()}
 if(e.target.closest("nav a")){nav.classList.remove("open");burger.setAttribute("aria-expanded",false)}
 });
